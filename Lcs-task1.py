@@ -7,57 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/1OtFGoSwTy0ikLCIVhYHiuHa1GpduihLC
 """
 
-# cost_matrix = [[0 for _ in range(n + 1)] for _ in range(m + 1)]
-
-# for i in range m:
-#   for j in range n:
-#     if a[i]=0 or b[j]=0:
-#       c[i,j].val=0
-#       c[i,j].dir='h'
-#     else:
-#       if(a[i] != b[j]):
-#         c[i,j].val= max[c[i-1,j].val >= c[i,j-1].val]
-#       if(c[i-1,j].val>=c[i,j-1].val):
-#         c[i,j].dir='u'
-#       else:
-#         c[i,j].dir='s'
-#     else:
-#       c[i,j].val=c[i-1,j-1].val+1
-#       c[i,j].dir='d'
-
-# rows = 5
-# cols = 5
-# array = [[None for _ in range(cols)] for _ in range(rows)] # Correctly initialize the 2D list
-
-# for i in range(rows):
-#   for j in range(cols):
-#     if(i!=0 and j!=0):
-#       array[i][j]= "-1"
-# for i in range(rows):
-#     array[i][0] = "0/h"
-# for j in range(cols):
-#     array[0][j] = "0/h"
-
-# print("Array:")
-# for row in array:
-#     print(row)
-
-
-# for i in range rows:
-#   for j in range cols:
-#     if a[i]=0 or b[j]=0:
-#       c[i,j].val=0
-#       c[i,j].dir='h'
-#     else:
-#       if(a[i] != b[j]):
-#         c[i,j].val= max[c[i-1,j].val >= c[i,j-1].val]
-#       if(c[i-1,j].val>=c[i,j-1].val):
-#         c[i,j].dir='u'
-#       else:
-#         c[i,j].dir='s'
-#     else:
-#       c[i,j].val=c[i-1,j-1].val+1
-#       c[i,j].dir='d'
 
 X = "AGCCCTAAGGGCTACCTAGCTT"
 Y = "GACAGCCTACAAGCGTTAGCTTG"
